@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quán Nhà Mình</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Quán Nhà Mình</h1>
+
+  <!-- Tìm kiếm và lọc -->
+  <div class="tim-kiem">
+    <input type="text" id="oTimKiem" placeholder="Nhập tên món..." onkeyup="hienThiMon()">
+    <select id="oLoc" onchange="hienThiMon()">
+      <option value="Tất cả">Tất cả</option>
+      <option value="Món chính">Món chính</option>
+      <option value="Ăn vặt">Ăn vặt</option>
+      <option value="Đồ uống">Đồ uống</option>
+    </select>
+  </div>
+
+  <div class="noi-dung">
+    <!-- Danh sách món -->
+    <div id="danhSachMon"></div>
+
+    <!-- Giỏ hàng -->
+    <div class="gio-hang">
+      <h2>Giỏ hàng</h2>
+      <div id="noiDungGio"></div>
+      <h3>Tổng tiền: <span id="tongTien">0</span>đ</h3>
+      <button onclick="xoaGio()">Xóa giỏ hàng</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
