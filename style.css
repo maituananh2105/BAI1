@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f6ef;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2f6b3f;
+}
+
+.tim-kiem {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tim-kiem input, .tim-kiem select {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.noi-dung {
+  display: flex;
+  gap: 20px;
+}
+
+#danhSachMon {
+  flex: 3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.mon {
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  width: 180px;
+  text-align: center;
+}
+
+.mon .anh {
+  font-size: 50px;
+}
+
+.mon .gia {
+  color: red;
+  font-weight: bold;
+}
+
+button {
+  background-color: #2f6b3f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1f4d2b;
+}
+
+.gio-hang {
+  flex: 1;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  height: fit-content;
+}
+
+.dong-gio {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+
+/* Màn hình nhỏ (điện thoại): xếp giỏ hàng xuống dưới */
+@media (max-width: 700px) {
+  .noi-dung {
+    flex-direction: column;
+  }
+}
